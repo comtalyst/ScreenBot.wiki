@@ -1,0 +1,1 @@
+Created by comtalyst with IntelIJ IDEA. This project is created for education about GitHub, JavaFX, ImageProcessing, Java Programming Language and more... . It doesn't have any copyright restriction, feel free to use/modify in any methods!
