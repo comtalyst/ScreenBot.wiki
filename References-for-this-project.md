@@ -18,3 +18,17 @@ http://stackoverflow.com/questions/30970005/bufferedimage-to-javafx-image
 **Fxml Tutorials**<br>
 http://tutorials.jenkov.com/javafx/imageview.html
 http://stackoverflow.com/questions/32806068/how-to-change-fxml-lable-text-by-id
+
+**Java Multithreading**<br>
+http://stackoverflow.com/questions/36332365/how-to-run-loop-without-freezing-my-app
+
+**JavaFX Working Service**<br>
+http://stackoverflow.com/questions/16708931/javafx-working-with-threads-and-gui
+http://stackoverflow.com/questions/24461573/javafx-service-to-update-gui-objects-status
+
+**Other Java Tips & Tricks**<br>
+http://stackoverflow.com/questions/24104313/how-to-delay-in-java
+
+
+
+
